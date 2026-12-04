@@ -1,0 +1,122 @@
+#nav {
+    list-style: none;
+    margin: 0;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: darkgray;
+}
+
+#nav li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+#nav li a:hover {
+    color: #CD001A; ;
+}
+
+
+#hols {
+    text-align: right;
+
+}
+
+#name {
+    color: #CD001A; ;
+}
+
+body{
+    background-color: #F0F0F0;
+    font-family:Arial, Helvetica, sans-serif
+}
+
+p{
+    text-align: center;
+}
+
+#title {
+    text-align: center;
+    color: #CD001A; ;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    font-size: 22px;
+    margin-left: 20px;
+}
+
+#hols{
+    height: auto;
+    border-radius: 30% 0 30% 0;
+    margin-top: 50px;
+    margin-right: 20px;
+}
+
+#contact {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+#contact h1 {
+    text-align: center;
+    color: #CD001A; ;
+    font-size: 30px;
+}
+
+#contact p {
+    text-align: center;
+    color: #292929;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contact label {
+    font-weight: bold;
+    color: #292929;
+}
+
+#contact input,
+#contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#contact textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact button {
+    background-color: #CD001A; ;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: darkgrey;
+}
+
+
